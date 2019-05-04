@@ -182,7 +182,7 @@
 
 ```json
 {
-  "homework_name" : "청소기 돌리기",
+  "housework_name" : "청소기 돌리기",
   "assignee_id" : {담당자 uid}
 }
 ```
