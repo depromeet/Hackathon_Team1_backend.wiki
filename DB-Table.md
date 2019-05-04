@@ -1,0 +1,1 @@
+![DB](https://github.com/depromeet/Hackathon_Team1_backend/issues/1)
