@@ -1,1 +1,1 @@
-![DB](https://github.com/depromeet/Hackathon_Team1_backend/issues/1)
+![DB](https://user-images.githubusercontent.com/23554779/57178597-e876ad00-6ead-11e9-91fb-266d0d2386ce.png)
