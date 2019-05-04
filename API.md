@@ -385,7 +385,7 @@
 
 |     Params      | Type   | 설명             |
 | :-------------: | :----- | ---------------- |
-| sharing_user_id | STRING | 공유할 사용자 id |
+| sharing_user_id | INT | 공유할 사용자 id |
 
 ### response
 
