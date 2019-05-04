@@ -25,7 +25,7 @@
 |                 이름                 | Method |           URI           |
 | :----------------------------------: | :----: | :---------------------: |
 |                로그인                |  POST  |      /api/signin/       |
-|             할 일 리스트             |  GET   |        /api/task        |
+|             할 일 리스트             |  POST   |        /api/tasklist        |
 | 할 일 추가 (추가 시 담당자까지 지정) |  POST  |        /api/task        |
 |              할 일 완료              |  POST  | /api/task/{houseworkId} |
 |              할 일 삭제              | DELETE | /api/task/{houseworkId} |
@@ -104,7 +104,7 @@
 
 #### URI
 
-`GET /api/task`
+`POST /api/task`
 
 
 
@@ -126,6 +126,7 @@
 
 ### Request Example
 
+### // TODO request body 써주세용
 ```json
 
 ```
